@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodaddy Group | Rwanda's Leading Media & Ad House</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #111; }
+        .text-balance { text-wrap: balance; }
+        .pill { border-radius: 999px; }
+        .bg-soft { background-color: #fbfbfd; }
+        .transition-expo { transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .hover-lift:hover { transform: translateY(-8px); }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: saturate(180%) blur(20px); }
+        .mask-image { mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
+    </style>
+</head>
+<body class="antialiased selection:bg-red-600 selection:text-white">
+
+    <!-- Sticky Navigation -->
+    <nav class="fixed top-0 w-full z-[100] glass-nav border-b border-gray-100">
+    <div class="max-w-[1440px] mx-auto px-6 h-20 flex justify-between items-center">
+        <div class="flex items-center space-x-10">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="images/logo.png" alt="Logo" class="h-20 md:h-22 w-auto object-contain">
+            </a>
+            <div class="hidden lg:flex space-x-8 text-[13px] font-medium text-gray-500 uppercase tracking-widest">
+                <a href="#services" class="hover:text-black transition">Expertise</a>
+                <a href="#work" class="hover:text-black transition">Portfolio</a>
+                <a href="#impact" class="hover:text-black transition">Impact</a>
+                <a href="#contact" class="hover:text-black transition">Location</a>
+            </div>
+        </div>
+        <div class="flex items-center space-x-4">
+            <span class="hidden sm:inline-block text-[11px] font-bold text-red-600 uppercase tracking-[0.2em]">Open 24 Hours</span>
+            <a href="tel:0782328126" class="pill bg-black text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest hover:bg-red-600 transition-expo">
+                Inquiry
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7" data-aos="fade-up">
+                <span class="inline-block py-1 px-3 rounded-full bg-red-50 text-red-600 text-[10px] font-bold uppercase tracking-[0.2em] mb-6">
+                    Kigali's Premier Media House
+                </span>
+                <h1 class="text-[64px] md:text-[90px] leading-[0.95] font-semibold tracking-tighter mb-8">
+                    Drive the future <br>with <span class="text-gray-300 italic">performance.</span>
+                </h1>
+                <p class="text-xl text-gray-500 max-w-xl leading-relaxed mb-10">
+                    The Best Media House, Advertisement and Marketing Company in Rwanda. We don't just create content; we build digital legacies.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="pill bg-black text-white px-10 py-5 font-bold uppercase text-xs tracking-widest hover:scale-105 transition-expo">
+                        Explore Work
+                    </button>
+                    <div class="flex items-center space-x-4 px-6 border-l border-gray-200">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-gray-200 border-2 border-white"></div>
+                            <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-white"></div>
+                            <div class="w-8 h-8 rounded-full bg-gray-400 border-2 border-white"></div>
+                        </div>
+                        <p class="text-[11px] font-bold uppercase text-gray-400">10+ Verified Reviews</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="rounded-[32px] overflow-hidden shadow-2xl">
+                    <img src="images/2.jpeg" alt="Work" class="w-full h-[600px] object-cover">
+                </div>
+                <!-- Float card -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 hidden md:block">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-white">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold leading-none">5.0</p>
+                            <p class="text-[10px] uppercase font-bold text-gray-400 tracking-widest">Google Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Ticker -->
+    <section class="border-y border-gray-100 py-10 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 overflow-hidden">
+            <div class="flex justify-between items-center flex-wrap gap-8 opacity-40 grayscale">
+                <span class="font-black text-2xl uppercase italic tracking-tighter">Production</span>
+                <span class="font-black text-2xl uppercase italic tracking-tighter">Branding</span>
+                <span class="font-black text-2xl uppercase italic tracking-tighter">Marketing</span>
+                <span class="font-black text-2xl uppercase italic tracking-tighter">Cinema</span>
+                <span class="font-black text-2xl uppercase italic tracking-tighter">Advertising</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-soft">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="mb-20 text-center">
+                <h2 class="text-sm font-bold text-red-600 uppercase tracking-[0.4em] mb-4">Core Expertise</h2>
+                <p class="text-4xl md:text-5xl font-semibold tracking-tight">Smarter media, powered <br> by innovative technology.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Large Card -->
+                <div class="md:col-span-2 bg-white p-12 rounded-[40px] border border-gray-100 hover-lift transition-expo flex flex-col justify-between h-[500px] relative overflow-hidden">
+                    <div class="relative z-10">
+                        <div class="w-14 h-14 bg-red-50 rounded-2xl flex items-center justify-center text-red-600 mb-8">
+                            <i class="fa-solid fa-video text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-semibold mb-4">Media Production</h3>
+                        <p class="text-gray-500 max-w-sm leading-relaxed">
+                            From 8K cinematography to high-end photography. We own the lens that captures Rwanda's growth.
+                        </p>
+                    </div>
+                    <img src="images/1.jpg" class="absolute right-0 bottom-0 w-2/3 h-full object-cover opacity-10 grayscale mask-image" alt="">
+                </div>
+                
+                <!-- Vertical Card -->
+                <div class="bg-black text-white p-12 rounded-[40px] hover-lift transition-expo flex flex-col justify-between h-[500px]">
+                    <div>
+                        <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-red-500 mb-8">
+                            <i class="fa-solid fa-chart-line text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-semibold mb-4">Strategic Marketing</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Data-driven campaigns that convert views into revenue.
+                        </p>
+                    </div>
+                    <button class="flex items-center space-x-2 text-sm font-bold uppercase tracking-widest text-red-500">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mt-6">
+                <div class="bg-white p-12 rounded-[40px] border border-gray-100 hover-lift transition-expo">
+                    <h3 class="text-2xl font-semibold mb-4">Billboard Advertising</h3>
+                    <p class="text-gray-500">Premium placements across Kigali's most trafficked routes.</p>
+                </div>
+                <div class="bg-white p-12 rounded-[40px] border border-gray-100 hover-lift transition-expo">
+                    <h3 class="text-2xl font-semibold mb-4">Brand Identity</h3>
+                    <p class="text-gray-500">Logo design and corporate storytelling for the modern era.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Gallery (The 9 Photos mentioned) -->
+    <section id="work" class="py-32 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <h2 class="text-5xl font-semibold tracking-tighter">Real impact of <br> Driving Innovation.</h2>
+                </div>
+                <div class="text-right">
+                    <p class="text-gray-400 text-sm max-w-[280px]">Our recent works across media house, advertisement, and marketing sectors.</p>
+                </div>
+            </div>
+
+            <!-- Bento Grid for 9 Photos -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="col-span-2 row-span-2 h-[600px] rounded-[32px] overflow-hidden group">
+                    <img src="images/3.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                </div>
+                <div class="h-[290px] rounded-[32px] overflow-hidden group">
+                    <img src="images/4.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                </div>
+                <div class="h-[290px] rounded-[32px] overflow-hidden group">
+                    <img src="images/5.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                </div>
+                <div class="col-span-2 h-[294px] rounded-[32px] overflow-hidden group">
+                    <img src="images/6.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                </div>
+                <div class="h-[290px] rounded-[32px] overflow-hidden group">
+                    <img src="images/7.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                </div>
+                <div class="h-[290px] rounded-[32px] overflow-hidden group border border-gray-100 flex flex-col items-center justify-center p-6 text-center">
+                    <p class="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">View Portfolio</p>
+                    <p class="text-lg font-medium">+9 Major Projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact / Review Section -->
+    <section id="impact" class="py-32 bg-soft border-y border-gray-100">
+        <div class="max-w-[1440px] mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-4xl font-semibold mb-8">Trusted by the best <br> in Rwanda.</h2>
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-red-600 text-2xl font-bold italic font-serif">"</div>
+                        <p class="text-lg italic text-gray-600 leading-relaxed">
+                            Goodaddy Group transformed our market presence in just 3 months. Their attention to detail in production is world-class.
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200"></div>
+                        <div>
+                            <p class="font-bold">Happy Client</p>
+                            <p class="text-[10px] uppercase tracking-widest text-gray-400">Top 10 Google Reviewer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white p-10 rounded-[32px] shadow-sm">
+                    <p class="text-4xl font-bold mb-2">120+</p>
+                    <p class="text-[10px] uppercase font-bold text-gray-400 tracking-[0.2em]">Projects Delivered</p>
+                </div>
+                <div class="bg-white p-10 rounded-[32px] shadow-sm">
+                    <p class="text-4xl font-bold mb-2">10</p>
+                    <p class="text-[10px] uppercase font-bold text-gray-400 tracking-[0.2em]">Perfect Reviews</p>
+                </div>
+                <div class="bg-white p-10 rounded-[32px] shadow-sm">
+                    <p class="text-4xl font-bold mb-2">24h</p>
+                    <p class="text-[10px] uppercase font-bold text-gray-400 tracking-[0.2em]">Response Time</p>
+                </div>
+                <div class="bg-red-600 text-white p-10 rounded-[32px] shadow-sm">
+                    <p class="text-4xl font-bold mb-2">100%</p>
+                    <p class="text-[10px] uppercase font-bold text-red-100 tracking-[0.2em]">Rwandan Owned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map/Contact Section -->
+    <section id="contact" class="py-32 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="rounded-[40px] overflow-hidden h-[600px] shadow-2xl relative">
+                    <!-- Placeholder for Map - typically an iframe -->
+                    <div class="absolute inset-0 bg-gray-100 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fa-solid fa-location-dot text-4xl text-red-600 mb-4"></i>
+                            <p class="font-bold">15 KN 5 Rd, Kigali</p>
+                            <p class="text-sm text-gray-400 uppercase tracking-widest mt-2">Visit our main office</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80" class="w-full h-full object-cover opacity-50 mix-blend-multiply">
+                </div>
+                
+                <div>
+                    <h2 class="text-5xl font-semibold tracking-tighter mb-12">Start your journey <br> with us today.</h2>
+                    <div class="space-y-10">
+                        <div class="group cursor-pointer">
+                            <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-2">Call our team</p>
+                            <p class="text-3xl font-medium group-hover:text-red-600 transition">0782 328 126</p>
+                        </div>
+                        <div class="group cursor-pointer">
+                            <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-2">Office Location</p>
+                            <p class="text-3xl font-medium group-hover:text-red-600 transition">15 KN 5 Rd, Kigali</p>
+                        </div>
+                        <div class="group cursor-pointer">
+                            <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-2">Operating Hours</p>
+                            <p class="text-3xl font-medium group-hover:text-red-600 transition">Open 24 Hours</p>
+                        </div>
+                    </div>
+                    <button class="mt-16 pill bg-black text-white px-12 py-6 font-bold uppercase text-xs tracking-widest hover:bg-red-600 transition-expo">
+                        Get a Free Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-32 pb-12">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 pb-24 border-b border-white/10">
+                <div class="col-span-2">
+                    <div class="flex items-center space-x-2 mb-8">
+                        <div class="w-6 h-6 bg-red-600 rounded-full"></div>
+                        <span class="font-bold tracking-tighter text-2xl uppercase">Goodaddy</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm leading-relaxed">
+                        The Best Media House, Advertisement and Marketing Company in Rwanda. We empower brands with world-class digital tools.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-widest mb-8">Company</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Our Services</a></li>
+                        <li><a href="#" class="hover:text-white transition">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-widest mb-8">Social</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition">LinkedIn</a></li>
+                        <li><a href="#" class="hover:text-white transition">YouTube</a></li>
+                        <li><a href="#" class="hover:text-white transition">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-12 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-gray-500 text-[11px] uppercase tracking-widest">© 2024 Goodaddy Group. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-[11px] font-bold text-gray-500 uppercase tracking-widest hover:text-white">Privacy</a>
+                    <a href="#" class="text-[11px] font-bold text-gray-500 uppercase tracking-widest hover:text-white">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
